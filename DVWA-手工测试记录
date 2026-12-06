@@ -20,7 +20,7 @@
 
 - Payload：`1' UNION SELECT user, password FROM users -- `
 - 结果：成功脱库，页面回显了所有用户的账号及 MD5 加密的密码。
-  ![结果图片](./sql-low.png)
+  ![结果图片](sql-low.png)
 
 ### 1.4 修复建议
 
