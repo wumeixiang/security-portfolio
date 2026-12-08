@@ -20,7 +20,7 @@
 
 - Payload：`1' UNION SELECT user, password FROM users -- `
 - 结果：成功脱库，页面回显了所有用户的账号及 MD5 加密的密码。
-  ![结果图片](images/sql-low.png)
+  ![结果图片](../images/sql-low.png)
 
 ### 1.4 修复建议
 
@@ -40,9 +40,9 @@ Medium 级别下，前端使用了下拉框限制输入，后端使用了 `mysql
 2. 在 Burp 中将 `id=1` 修改为 `id=1 OR 1=1`，放行。
 3. 页面成功爆出所有用户数据。
 
-![Burp改包](images/sql1-medium.png)
+![Burp改包](../images/sql1-medium.png)
 
-![浏览器回显](images/sql2-medium.png)
+![浏览器回显](../images/sql2-medium.png)
 
 ### 2.3 修复建议
 
@@ -61,9 +61,9 @@ Medium 级别下，前端使用了下拉框限制输入，后端使用了 `mysql
 1. 在 Message 框中输入 `<script>alert('Stored XSS')</script>`。
 2. 提交后，页面弹出警告框。刷新页面后，警告框再次弹出。
 
-![留言板输入](images/XSS1-low.png)
+![留言板输入](../images/XSS1-low.png)
 
-![结果图片](images/XSS2-low.png)
+![结果图片](../images/XSS2-low.png)
 
 ### 3.3 修复建议
 
@@ -82,7 +82,7 @@ Medium 级别下，前端使用了下拉框限制输入，后端使用了 `mysql
 1. 在 Name 框输入 `<scr<script>ipt>alert(1)</script>`。
 2. 后端删除了中间的 `<script>`，剩余字符拼接为 `<script>alert(1)</script>` 并被浏览器执行。
 
-![结果截图](images/xss-medium.png)
+![结果截图](../images/xss-medium.png)
 
 ### 4.3 修复建议
 
