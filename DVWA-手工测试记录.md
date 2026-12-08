@@ -1,6 +1,6 @@
 # DVWA 漏洞手工测试记录
 
-**测试人员**：[吴美香]
+**测试人员**：[wumeixiang]
 **测试时间**：2026年12月
 **测试环境**：DVWA / PHP 7.3 / MySQL 5.7 / Burp Suite
 **测试工具**：Burp Suite, 浏览器 F12
