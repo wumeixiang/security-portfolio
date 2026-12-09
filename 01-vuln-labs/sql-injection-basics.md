@@ -1,6 +1,4 @@
-# **SQL 注入基础：数据获取与登录绕过**
-
-
+# SQL 注入基础：数据获取与登录绕过
 
 **测试平台**：PortSwigger Web Security Academy
 
