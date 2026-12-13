@@ -5,5 +5,5 @@
 ## 📁 核心作品
 
 * [👉 点击查看：DVWA 手工漏洞测试记录](./00-getting-started/DVWA-手工测试记录.md)
-
+* [👉 点击查看：SQL 注入漏洞综合攻击面与防御指南](./01-vuln-labs/sql-injection-summary.md)
 
