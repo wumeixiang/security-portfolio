@@ -92,7 +92,7 @@
 - 管理员账号：`administrator`
 - 提取密码：`jqll6smmbssjws2teiut`
 - 通关截图：
-  ![Lab 8 报错截图](../images/lab8-error-blind.png)
+  ![Lab 8 爆破截图](../images/lab8-error-blind.png)
   ![Lab 8 通关截图](../images/lab8-solved.png)
 
 
