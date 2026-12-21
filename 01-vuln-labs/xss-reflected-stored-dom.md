@@ -18,7 +18,6 @@
 ![反射型 XSS2](../images/Reflected-XSS-2.png)
 ![反射型 XSS通过](../images/Reflected-XSS-3.png)
 
-
 ## 实验 2：存储型 XSS（HTML 上下文无编码）
 
 - 注入点：评论 `comment` 字段
@@ -40,11 +39,39 @@
 - Payload：`"><svg onload=alert(1)>`
 - 原理：闭合 img 属性并注入 SVG onload 事件
 - 截图：
-![DOM 型 XSS1](../images/DOM-XSS-1.png)
+  ![DOM 型 XSS1](../images/DOM-XSS-1.png)
 
 ![DOM型 XSS2](../images/DOM-XSS-2.png)
 
 ![DOM型 XSS通过](../images/DOM-XSS-3.png)
+
+## 4. DOM 型 XSS（innerHTML sink）
+
+- Source：`location.search`
+
+- Sink：`innerHTML`
+
+- Payload：`<img src=1 onerror=alert(1)>`
+
+- 原理：innerHTML 不执行 script，但会解析 HTML 标签，利用 img onerror 触发
+
+- 截图：
+
+![DOM 型 XSS1](../images/DOM-XSS-innerHTM1.png)
+
+![DOM 型 XSS1](../images/DOM-XSS-innerHTM-solved.png)
+
+![DOM 型 XSS1](../images/DOM-XSS-innerHTM-result.png)
+
+
+
+## 5. 上下文与防御对比
+
+| 类型    | 数据流               | 典型上下文        | 防御重点                                    |
+| ----- | ----------------- | ------------ | --------------------------------------- |
+| 反射型   | URL → 服务端 → HTML  | HTML 正文/属性   | 服务端按上下文输出编码                             |
+| 存储型   | 表单 → 数据库 → HTML   | 评论/文章正文      | 输出编码 + 输入校验                             |
+| DOM 型 | URL → 前端 JS → DOM | 属性/innerHTML | 避免危险 sink，用 textContent / createElement |
 
 ## 三类 XSS 对比
 
