@@ -57,11 +57,11 @@
 
 - 截图：
 
-![DOM 型 XSS1](../images/DOM-XSS-innerHTM1.png)
+![DOM 型 XSS1](../images/DOM-XSS-innerHTML.png)
 
-![DOM 型 XSS1](../images/DOM-XSS-innerHTM-solved.png)
+![DOM 型 XSS1](../images/DOM-XSS-innerHTML-solved.png)
 
-![DOM 型 XSS1](../images/DOM-XSS-innerHTM-result.png)
+![DOM 型 XSS1](../images/DOM-XSS-innerHTML-result.png)
 
 
 

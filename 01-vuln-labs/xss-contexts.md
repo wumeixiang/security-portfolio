@@ -110,9 +110,9 @@
 
 ![未被过滤标签结果](../images/lab-xss-Filter-tags-result.png)
 
-![未被过滤属性](../images/lab-xsll-Filter-properties.png)
+![未被过滤属性](../images/lab-xss-Filter-properties.png)
 
-![未被过滤属性结果](../images/lab-xsll-Filter-properties-result.png)
+![未被过滤属性结果](../images/lab-xss-Filter-properties-result.png)
 
 ![黑名单绕过 XSS](../images/lab-xss-blacklist.png)
 
